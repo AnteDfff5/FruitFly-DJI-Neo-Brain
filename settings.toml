@@ -1,0 +1,200 @@
+# Every number you might want to tune. No code changes needed.
+# Speeds in m/s, turn rates in deg/s, heights in m, times in s, neuron drive in Hz.
+
+# Drives in Hz: the rate of input spikes given to a neuron group. The neurons fire a little less often
+# than that (19 Hz at 20, 36 at 40, 65 at 80: see flyfly/brain.py).
+[brain]
+w_syn = 0.275            # synapse strength (Shiu et al. 2024 value)
+tick_ms = 50             # brain simulated per control step
+
+[fruit]                  # red round "fruit" detector
+search = true            # look for red balls at all (B key toggles)
+hue_low = 8              # OpenCV hue 0-180: red is <= hue_low or >= hue_high
+hue_high = 170
+min_sat = 120
+min_val = 60
+min_area_px = 30         # in a 320-px-wide copy of the frame
+min_roundness = 0.65     # 1 = perfect circle
+min_fill = 0.55          # blob area / enclosing circle area
+confirm_s = 0.3          # must be seen this long before the fly reacts
+lost_after_s = 1.0       # hidden this long -> back to exploring
+drive_hz = 60            # LC10 drive when the fruit is fully on one side
+hold_size = 0.07         # stop approaching when the fruit is this wide (fraction of image width)
+lead_s = 0.4             # aim this far ahead of the fruit's sideways motion (stops swinging past it;
+                         # tested: swinging ~22 deg -> 3-5 deg, forest crashes unchanged). 0 = off
+steer_width = 0.6        # how far off-centre the fruit must be for a full one-sided turn
+
+[loom]
+flow_width = 160         # optic flow is computed on a frame this wide
+band_top = 0.10          # rows used, as fraction of image height (ignore sky top / ground bottom)
+band_bottom = 0.62       # just below the horizon: nearby ground would look like looming
+tiles_x = 12             # looming patches across the view: narrow (~7 deg), so a trunk fills a patch and is
+                         # noticed 2-3 m away, not 0.6-1 m (6 x 3: 3x the forest crashes)
+tiles_y = 4
+min_texture = 12         # pixels with less contrast are ignored by the flow
+min_tile_px = 25
+pick = 2                 # obstacles: 2nd strongest patch in each third of the view
+pick_escape = 4          # escape: 4th strongest patch (several patches must agree: no panic from one noisy patch)
+smooth_s = 0.15
+blank_fraction = 0.85    # this much of a third of the view without detail = plain wall there
+# obstacle channel (LPLC1 -> steering, never escape)
+obstacle_start = 0.6     # expansion (1/s) where obstacle drive starts (~3.3 s to contact)
+obstacle_full = 1.5      # expansion where it is maximal (~1.3 s to contact)
+obstacle_hz = 40         # LPLC1 drive at full obstacle signal
+# escape channel (LC4 + LPLC2 -> giant fiber -> jump motor neuron)
+escape_start = 4.0       # expansion (1/s) where looming drive starts: only fast things (a tree you fly toward stays below)
+escape_full = 10.0
+escape_hz = 80           # LC4 + LPLC2 drive at full looming
+blank_drive = 2.0        # expansion assumed where the view is plain (a wall close by) while flying forward
+blank_memory = false     # true: a plain wall stays "close" while it fills the view, also while backing away from it
+                         # (on indoors, see [indoor])
+mask_margin_px = 11      # DJI Neo: also ignore this many pixels (of the 160-wide flow picture) around DJI Fly's
+                         # joysticks and buttons. Their edges stand still while the world moves and fake an obstacle
+                         # when turning: worst 0.97 /s with 5 px, 0.17 with 11 (tests/test_camera_angle.py)
+
+[cord]                   # how command-neuron activity becomes drone commands
+turn_per_hz = 1.2        # deg/s of turn per Hz of DNa02 right-left difference
+max_turn = 90
+avoid_turn_per_hz = 1.2  # turn away from the DNp06 side (obstacle)
+avoid_side_per_hz = 0.001  # sidestep away (m/s per Hz): flies avoid by turning, sidesteps make it wobble
+avoid_slow_per_hz = 0.005  # brake (m/s per Hz of DNp06 total): close to a tree it stops and turns
+escape_ttmn_hz = 20      # jump motor neuron rate that triggers an escape...
+escape_gf_hz = 110       # ...while the giant fiber (DNp01) fires at least this fast (swats: 130-280 Hz)
+smooth_s = 0.5           # smoothing of exploring/fruit turns (each side is one neuron counted per 50 ms)
+avoid_smooth_s = 0.2     # obstacle turns and braking react faster
+follow_smooth_s = 0.2    # turn smoothing while following the fruit (less delay = no swinging; old value 0.5)
+fruit_turn_per_hz = 0.7  # gentler turns while following the fruit (old value 1.2)
+escape_time = 0.7
+escape_side = 0.6        # m/s sideways away from the threat (blind side: keep it small)
+escape_up = 0.8          # m/s up (trunks are vertical: up is the safe way out)
+escape_back = 0.25       # m/s backwards (the camera looks forward: backing up is blind. Tested, 6 forest flights
+                         # each: with 0.25 and max_reverse 0.15 the same crashes, 6 and 6, the same area explored,
+                         # more swats dodged, 28 against 20 of 66; crashes while reversing 3 -> 1)
+alert_time = 3.0         # after an escape: faster, ignores fruit, no landing
+land_dnp07_hz = 60       # landing neuron rate that means "land"
+land_hold_s = 0.3
+takeoff_ttmn_hz = 20     # when landed: jump motor neuron rate that means "take off"
+
+[flight]
+start_height = 1.2
+min_height = 0.8
+max_height = 2.5
+height_wander_s = 15     # how slowly the preferred height drifts
+cruise = 0.7
+alert_cruise = 1.0
+max_speed = 1.2
+max_up = 0.6
+max_reverse = 0.15       # m/s: braking hard never backs up faster than this (it cannot see behind; indoors 0.5)
+height_gain = 1.0        # m/s per m of height error
+fruit_speed_gain = 12.0  # m/s per unit of (hold_size - fruit size)
+fruit_height_gain = 0.6  # m/s per unit of fruit vertical position
+takeoff_countdown = 5    # s after start before automatic takeoff (0 = wait for T)
+
+[explore]                # exploring: hold a goal direction (like flies do), change it every so often.
+change_min_s = 6         # the fly's goal steering neurons (PFL3) steer toward it
+change_max_s = 15
+turn_sd_deg = 70         # size of a typical change of direction
+goal_hz = 40             # PFL3 drive (on top of base_hz) when the goal is fully to one side
+base_hz = 5
+noise_hz = 6             # small random drive on top (real neurons are never silent)
+tau_s = 0.5
+blocked_hz = 60          # avoiding obstacles harder than this (DNp06 Hz) ...
+blocked_s = 3            # ... for this long: pick a new direction
+lead_s = 0.0             # while turning toward the goal, ease off early (experimental, off)
+# The fly's own compass: heading as a bump of activity on the compass neurons (EPG), the goal on the goal neurons
+# (FC2); the brain works out which way to turn (EPG, Delta7 -> PFL3 <- FC2 -> DNa02). false = flyfly works out
+# "goal is left/right" and drives PFL3 with it (goal_hz, base_hz, noise_hz above).
+compass = false
+compass_epg_hz = 150     # peak drive of the heading bump
+compass_fc2_hz = 150     # peak drive of the goal bump (going home: x home goal_hz / goal_hz)
+compass_noise_deg = 10   # the goal wobbles this much (like noise_hz)
+compass_turn_gain = 1.5  # the compass makes DNa02 fire less than PFL3 drive does: turn this much harder per Hz
+
+[landing]                # spontaneous landing: random drive to the landing input (LPLC4)
+enabled = true           # N key toggles
+sd_hz = 6
+tau_s = 2.0
+min_flight_s = 30        # never decides to land in the first seconds of a flight
+
+[rest]                   # after the fly landed by itself
+auto_takeoff = true
+sd_hz = 3                # random looming drive while resting -> spontaneous takeoff
+tau_s = 2.0
+min_rest_s = 5
+
+[home]
+arrive_radius = 0.6
+leash = 20               # further than this from home -> steer back
+goal_hz = 50             # PFL3 drive (on top of base_hz) when home is fully to one side
+base_hz = 5
+
+[safety]
+video_hover_s = 0.5      # no video this long -> hover
+video_land_s = 3.0       # no video this long -> land
+battery_land = 15        # % -> land
+battery_no_takeoff = 25  # % -> no new takeoffs
+
+[sound]
+enabled = true           # M key toggles
+
+[camera]
+hfov_deg = 82.6          # Tello camera; the simulator uses the same
+
+[drone]                  # real drone (Tello): stick units per m/s and per deg/s. Check on first flights.
+rc_per_mps = 50.0
+rc_per_degps = 1.0
+
+[indoor]                 # used instead of the values above with --indoor (and in the house simulator)
+max_height = 1.8
+min_height = 1.1        # above tables and sofas
+start_height = 1.3
+cruise = 0.3
+alert_cruise = 0.5
+leash = 8
+escape_side = 0.2       # walls you cannot see are close indoors: small sidesteps
+escape_back = 0.3
+escape_up = 0.4
+avoid_side_per_hz = 0.001
+avoid_slow_per_hz = 0.003  # a room is full of 'near' things: brake less, turn instead
+obstacle_start = 0.6
+band_bottom = 0.9        # look lower: the wall/floor line shows a wall coming closer (slow flight: floor motion is small)
+tiles_x = 6              # wide looming patches indoors: with narrow ones walls and furniture are everywhere,
+tiles_y = 3              # it kept turning on the spot (tested: explored 6 m2 instead of 24, fruit 1/10 instead of 6/10)
+min_tile_px = 60
+pick_escape = 2
+max_reverse = 0.5        # walls are close indoors: it has to back off them. With 0.15 the house test got 24 crashes in
+blank_memory = true      # 8 flights (16 before that limit); with 0.5 and the wall memory 9, explored 24 m2 against 28
+
+[neo_keep]               # values the Neo uses instead of the ones above (`flyfly neo` only)
+search = false           # no fruit search on the Neo for now (B key / the app's switch turns it on)
+min_height = 1.3         # pretend-phone test, 8 flights: 4 crashes against 8 with 0.8 (1.6: 8; so partly luck);
+                         # same area explored. Indoors [indoor] wins (1.1)
+# The Neo now uses the narrow looming patches like the simulator drone. Pretend-phone test in the forest,
+# 2 flights each: 0 crashes with narrow patches, 4 with the wide ones, same area explored.
+# To go back to the wide ones, remove the # from these lines:
+# tiles_x = 6
+# tiles_y = 3
+# min_tile_px = 60
+# pick_escape = 2
+# obstacle_start = 0.4
+# avoid_slow_per_hz = 0.007
+# cruise = 0.6
+
+[neo]                    # DJI Neo flown through the DJI Fly app on an Android phone (see README)
+stick_mode = 2           # DJI Fly control stick mode (2 = DJI default: left stick = up/down + turn)
+full_stick_mps = 4.5     # forward/sideways speed at full stick in DJI Fly's flight mode. Check: fly forward
+                         # with the stick fully pushed and read the speed DJI Fly shows. Cine mode is slower.
+                         # 4.5: measured on a DJI Neo (6.0 was a guess: it flew slower than the fly wanted)
+full_stick_up_mps = 1.3  # climb speed at full stick (measured on a DJI Neo; 2.0 was a guess)
+full_stick_yaw_dps = 120 # turn speed at full stick
+deadzone = 0.08          # DJI Fly ignores tiny stick moves: smallest move we make
+land_hold_s = 8          # no take-off button in the setup: hold the throttle down this long to land
+start_height = 1.2       # assumed height when you press G (launched by hand; DJI Fly does not tell us the height)
+takeoff_height = 0.6     # height after DJI Fly's take-off button (T): DJI Fly showed 0.6 m
+takeoff_hold_s = 3.0     # how long flyfly holds DJI Fly's big "Take Off" button
+takeoff_wait_s = 4.0     # then wait this long for the climb before the fly takes the sticks
+land_wait_s = 6.0        # landing (same buttons): wait this long after the hold for it to land
+resume_after_s = 1.0     # you touched the phone: flyfly takes the sticks back this long after you let go
+hfov_deg = 74            # width of the Neo camera picture in degrees: 74 measured on a DJI Neo with
+                         # uv run flyfly neo --camera-angle (DJI's 117.6 is corner to corner; 106 was the widest it
+                         # could be). Too wide a value makes every turn look like an obstacle. Measure yours.

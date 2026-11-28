@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+recordings/
+data/
+*.log
+results/snapshots/
+neo_layout.json
+flyfly_prefs.json
+dji_digits.npz
+results/

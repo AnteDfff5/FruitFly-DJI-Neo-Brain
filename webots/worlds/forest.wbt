@@ -1,0 +1,4167 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Grass.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/RoughOak.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/OldPlywood.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+
+WorldInfo {
+  info [
+    "flyfly: a fruit fly connectome flies the drone. Run: uv run flyfly sim"
+  ]
+  title "flyfly forest"
+  basicTimeStep 8
+  defaultDamping Damping {
+    linear 0.5
+    angular 0.5
+  }
+}
+Viewpoint {
+  orientation -0.2 0.05 0.98 2.9
+  position 4 -1 2.5
+  near 0.1
+  follow "Mavic 2 PRO"
+  followSmoothness 0.2
+}
+TexturedBackground {
+  texture "noon_cloudy_countryside"
+}
+TexturedBackgroundLight {
+  texture "noon_cloudy_countryside"
+}
+Floor {
+  size 120 120
+  tileSize 3 3
+  appearance Grass {
+  }
+}
+Solid {
+  translation 5.50 17.48 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.34
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.83
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.63
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 0"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.34
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -8.79 16.44 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.12
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.42
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.22
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 1"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.12
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 13.07 -1.41 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.20
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.88
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.68
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 2"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.20
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -10.79 -2.42 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.26
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.15
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.95
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 3"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.26
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 21.80 12.88 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.29
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.59
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.39
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 4"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.29
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -12.53 -14.95 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.29
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.64
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.44
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 5"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.29
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -20.43 0.66 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.25
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.52
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.32
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 6"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.25
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 5.69 0.62 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.26
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.85
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.65
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 7"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.26
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -21.48 -13.53 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.31
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.80
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.60
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 8"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.31
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -5.74 -21.84 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.75
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.55
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 9"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 15.27 6.15 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.33
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.69
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.49
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 10"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.33
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -6.10 4.32 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.14
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.99
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.79
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 11"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.14
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -7.79 -15.39 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.98
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.78
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 12"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 21.06 3.96 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.29
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.24
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.04
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 13"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.29
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.76 -15.37 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.24
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.84
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.64
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 14"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.24
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -4.29 -17.75 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.39
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.82
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.62
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 15"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.39
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.56 -8.78 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.36
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.26
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.06
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 16"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.36
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -16.21 15.18 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.38
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.50
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.30
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 17"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.38
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 3.07 -15.60 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.17
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.53
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.33
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 18"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.17
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -3.92 -11.46 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.13
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.48
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.28
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 19"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.13
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 11.06 -20.89 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.22
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.63
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.43
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 20"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.22
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -16.59 20.55 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.30
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.03
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.83
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 21"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.30
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 1.04 16.40 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.22
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.19
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.99
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 22"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.22
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 11.67 18.00 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.16
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.53
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.33
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 23"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.16
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -21.77 11.13 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.74
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.54
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 24"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -3.57 13.87 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.12
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.23
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.03
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 25"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.12
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -14.11 -6.77 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.39
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.17
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.97
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 26"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.39
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -7.04 -10.05 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.39
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.04
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.84
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 27"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.39
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 21.14 0.68 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.27
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.50
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.30
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 28"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.27
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 10.68 3.55 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.24
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.48
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.28
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 29"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.24
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -3.89 18.60 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.14
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.03
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.83
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 30"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.14
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 0.86 19.84 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.19
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.41
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.21
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 31"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.19
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.76 9.55 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.30
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.57
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.37
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 32"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.30
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -7.36 -4.48 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.18
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.65
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.45
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 33"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.18
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -12.63 18.28 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.36
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.71
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.51
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 34"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.36
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -1.50 5.64 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.30
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.78
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.58
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 35"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.30
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -19.28 -3.89 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.33
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.42
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.22
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 36"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.33
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 18.29 -19.95 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.13
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.62
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.42
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 37"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.13
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -10.88 -11.06 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.17
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.17
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.97
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 38"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.17
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -20.28 3.98 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.17
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.28
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.08
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 39"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.17
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -21.07 -8.33 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.38
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.14
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.94
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 40"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.38
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -13.58 3.27 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.13
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.40
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.20
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 41"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.13
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 20.24 15.58 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.13
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.94
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.74
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 42"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.13
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 13.09 -8.20 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.36
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.40
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.20
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 43"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.36
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -16.32 11.74 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.37
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.80
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.60
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 44"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.37
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 3.24 6.10 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.29
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.70
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.50
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 45"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.29
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.09 5.81 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.40
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.20
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 46"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -7.60 9.77 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.36
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.49
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.29
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 47"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.36
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -14.89 -20.83 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.30
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.81
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.61
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 48"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.30
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.15 14.54 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.23
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.97
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.77
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 49"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.23
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 1.74 -12.54 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.19
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.93
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.73
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 50"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.19
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 3.48 -8.81 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.14
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.36
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.16
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 51"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.14
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -16.23 -16.14 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.16
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.68
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.48
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 52"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.16
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 17.88 -10.15 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.21
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.43
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.23
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 53"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.21
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 16.89 -5.48 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.32
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.70
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.50
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 54"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.32
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 10.00 12.16 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.27
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.07
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 55"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 11.33 -13.60 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.19
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.14
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.94
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 56"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.19
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 9.72 21.86 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.38
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.44
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.24
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 57"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.38
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 12.19 -4.62 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.30
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.78
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.58
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 58"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.30
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -2.43 -5.36 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.24
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.63
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.43
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 59"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.24
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 15.15 1.86 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.23
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.15
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.95
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 60"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.23
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -2.36 11.02 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.17
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.51
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.31
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 61"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.17
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -12.44 11.84 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.14
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.07
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.87
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 62"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.14
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 9.67 -1.98 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.14
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.60
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.40
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 63"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.14
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 17.10 18.32 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.19
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.99
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.79
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 64"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.19
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 0.15 -16.58 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.17
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.46
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.26
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 65"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.17
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -10.30 1.19 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 2 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.20
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.12
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.92
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 66"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.20
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 4.40 -19.08 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.19
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.07
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 1.87
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 67"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.19
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 16.76 11.48 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 3 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.35
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.36
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.16
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 68"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.35
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -15.17 0.64 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.15
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 5.57
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 2.37
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 69"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.15
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 2.71 10.93 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 70"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 16.22 -2.39 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 71"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -15.65 8.20 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 72"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 7.94 0.84 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 73"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 15.56 -16.57 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 74"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation -10.96 13.63 0
+  children [
+    Pose {
+      translation 0 0 4.5
+      children [
+        Shape {
+          appearance RoughOak {
+            colorOverride 0.55 0.42 0.32
+            textureTransform TextureTransform {
+              scale 1 12
+            }
+          }
+          geometry Cylinder {
+            height 9.0
+            radius 0.07
+            subdivision 16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 4.00
+      children [
+        Shape {
+          appearance Grass {
+            textureTransform TextureTransform {
+              scale 3 3
+            }
+          }
+          geometry Sphere {
+            radius 0.80
+            subdivision 2
+          }
+        }
+      ]
+    }
+  ]
+  name "tree 75"
+  boundingObject Pose {
+    translation 0 0 4.5
+    children [
+      Cylinder {
+        height 9.0
+        radius 0.07
+      }
+    ]
+  }
+  locked TRUE
+}
+Solid {
+  translation 2.33 -4.16 0.40
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH0 Sphere {
+        radius 0.66
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 0"
+  boundingObject USE BUSH0
+  locked TRUE
+}
+Solid {
+  translation -4.78 -1.34 0.40
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH1 Sphere {
+        radius 0.66
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 1"
+  boundingObject USE BUSH1
+  locked TRUE
+}
+Solid {
+  translation 0.15 -6.48 0.41
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH2 Sphere {
+        radius 0.69
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 2"
+  boundingObject USE BUSH2
+  locked TRUE
+}
+Solid {
+  translation -2.11 8.52 0.25
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH3 Sphere {
+        radius 0.41
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 3"
+  boundingObject USE BUSH3
+  locked TRUE
+}
+Solid {
+  translation 19.96 -5.90 0.33
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH4 Sphere {
+        radius 0.56
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 4"
+  boundingObject USE BUSH4
+  locked TRUE
+}
+Solid {
+  translation 13.12 13.10 0.34
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH5 Sphere {
+        radius 0.57
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 5"
+  boundingObject USE BUSH5
+  locked TRUE
+}
+Solid {
+  translation 5.73 -4.94 0.37
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH6 Sphere {
+        radius 0.62
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 6"
+  boundingObject USE BUSH6
+  locked TRUE
+}
+Solid {
+  translation 5.24 -11.87 0.44
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH7 Sphere {
+        radius 0.74
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 7"
+  boundingObject USE BUSH7
+  locked TRUE
+}
+Solid {
+  translation -8.43 -7.76 0.29
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH8 Sphere {
+        radius 0.49
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 8"
+  boundingObject USE BUSH8
+  locked TRUE
+}
+Solid {
+  translation 8.38 -12.18 0.27
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH9 Sphere {
+        radius 0.45
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 9"
+  boundingObject USE BUSH9
+  locked TRUE
+}
+Solid {
+  translation -14.33 -2.35 0.37
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH10 Sphere {
+        radius 0.62
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 10"
+  boundingObject USE BUSH10
+  locked TRUE
+}
+Solid {
+  translation -8.67 18.47 0.25
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH11 Sphere {
+        radius 0.41
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 11"
+  boundingObject USE BUSH11
+  locked TRUE
+}
+Solid {
+  translation -9.21 11.70 0.28
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH12 Sphere {
+        radius 0.46
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 12"
+  boundingObject USE BUSH12
+  locked TRUE
+}
+Solid {
+  translation 2.81 18.10 0.37
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH13 Sphere {
+        radius 0.61
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 13"
+  boundingObject USE BUSH13
+  locked TRUE
+}
+Solid {
+  translation -6.57 0.52 0.24
+  children [
+    Shape {
+      appearance Grass {
+        textureTransform TextureTransform {
+          scale 2 2
+        }
+      }
+      geometry DEF BUSH14 Sphere {
+        radius 0.41
+        subdivision 2
+      }
+    }
+  ]
+  name "bush 14"
+  boundingObject USE BUSH14
+  locked TRUE
+}
+DEF FRUIT Pose {
+  translation 0 0 -20
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.85 0.05 0.05
+        roughness 0.5
+        metalness 0
+      }
+      geometry Sphere {
+        radius 0.06
+        subdivision 3
+      }
+    }
+  ]
+}
+DEF SWATTER Pose {
+  translation 0 0 -30
+  children [
+    Shape {
+      appearance OldPlywood {
+      }
+      geometry Box {
+        size 0.04 0.35 0.35
+      }
+    }
+  ]
+}
+DEF DRONE Mavic2Pro {
+  translation 0 0 0.1
+  rotation 0 0 1 0
+  controller "<extern>"
+  supervisor TRUE
+  cameraSlot [
+    Camera {
+      width 320
+      height 240
+      fieldOfView 1.4416
+      near 0.05
+    }
+  ]
+}
